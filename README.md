@@ -1,6 +1,6 @@
 # BayesDH — Code Bundle (third revision)
 
-## 00. MCMC baselines (third revision) — read this first
+## 00. MCMC baselines (third revision)
 
 * `mcmc_cox_hmc.R` + `src/hmc_cox.c` replace the elliptical-slice samplers
   (`mcmc_cox_shrinkage.R`, removed). Hamiltonian-Monte-Carlo-within-Gibbs:
@@ -120,7 +120,7 @@ fix stabilises VB-SpikeSlab and BayesDH, which now give exact, correct
 selection under strong correlation (e.g. TP = 5/5, FP = 0 at rho = 0.9).
 
 ### (3) Correct variable-selection assessment
-K-fold CV is the right tool for **prediction**, but not for **selection**:
+K-fold CV is accurate for **prediction**, but not for **selection**:
 each fold fits on only (K-1)/K of the data (so the selected set is the one a
 method would return at a *smaller* sample size), and the K folds overlap
 heavily (they are not independent replicates), which biases TPR/FDR and
